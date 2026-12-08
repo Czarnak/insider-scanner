@@ -41,7 +41,7 @@ dependencies = [
     "pandas>=3.0.0,<4",
     "pdfplumber~=0.11",
     # Preserve the supported security floor for pdfminer's transitive dependency.
-    "cryptography>=48.0.1,<51",
+    "cryptography>=48.0.1,<52",
     # Preserve the supported NumPy range used by pandas and the optional GUI.
     "numpy>=2.4.1,<3",
     "platformdirs>=4.0,<5",
